@@ -5,18 +5,5 @@
   "home.rewardedAction": "짧은 광고 보고 내보내기 열기",
   "home.completedCount": "완료한 작업: {{count}}건",
   "home.bonusUnlocked": "이번 세션에서 보너스 내보내기가 열렸습니다",
-  "home.offlineBadge": "계정 없이 100% 오프라인 동작",
-  "home.settingsButton": "설정",
-  "settings.title": "설정",
-  "settings.close": "닫기",
-  "settings.privacyOptions": "광고 개인정보 설정",
-  "settings.exportBackup": "로컬 백업 내보내기 (JSON)",
-  "settings.deleteAll": "로컬 데이터 전체 삭제",
-  "settings.deleteConfirmTitle": "로컬 데이터를 모두 삭제할까요?",
-  "settings.deleteConfirmBody": "이 기기에 저장된 모든 기록이 영구적으로 삭제됩니다.",
-  "settings.cancel": "취소",
-  "settings.deleteConfirmAction": "삭제",
-  "settings.deletedNotice": "모든 로컬 데이터를 삭제했습니다.",
-  "settings.privacyPolicy": "개인정보처리방침",
-  "settings.support": "문의: cs@seorilabs.com"
+  "home.settingsButton": "설정"
 }

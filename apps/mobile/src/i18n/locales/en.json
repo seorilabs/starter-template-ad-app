@@ -5,18 +5,5 @@
   "home.rewardedAction": "Watch short ad to unlock bonus export",
   "home.completedCount": "Completed tasks: {{count}}",
   "home.bonusUnlocked": "Bonus export unlocked for this session",
-  "home.offlineBadge": "Works 100% offline — no account required",
-  "home.settingsButton": "Settings",
-  "settings.title": "Settings",
-  "settings.close": "Close",
-  "settings.privacyOptions": "Ad privacy choices",
-  "settings.exportBackup": "Export local backup (JSON)",
-  "settings.deleteAll": "Delete all local data",
-  "settings.deleteConfirmTitle": "Delete all local data?",
-  "settings.deleteConfirmBody": "This permanently erases all records stored on this device.",
-  "settings.cancel": "Cancel",
-  "settings.deleteConfirmAction": "Delete",
-  "settings.deletedNotice": "All local data has been erased.",
-  "settings.privacyPolicy": "Privacy Policy",
-  "settings.support": "Support: cs@seorilabs.com"
+  "home.settingsButton": "Settings"
 }
