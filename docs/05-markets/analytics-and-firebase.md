@@ -12,5 +12,5 @@
 
 1. 공용 무료(Spark) Firebase 프로젝트(예: `seolee-ad-portfolio-1`, 프로젝트당 최대 30개 앱)에 Android 앱을 등록한다(Firestore/Auth는 사용하지 않음).
 2. `google-services.json`은 레포에 커밋하지 않고 GitHub `google-play` Environment Secret `FIREBASE_ANDROID_GOOGLE_SERVICES_JSON_BASE64`로만 등록한다.
-3. `apps/mobile/src/analytics/`의 `createAnalyticsAdapter()`만 `@react-native-firebase/analytics` 구현으로 교체한다(`packages/product-core`와 UI 코드 변경 없음).
+3. `@seorilabs/app-mobile-kit`의 `useAppBootstrap({ appSlug, analytics })` 옵션에 `@react-native-firebase/analytics` 기반 `AnalyticsPort` 구현체를 주입한다(`packages/product-core`와 UI 코드 변경 없음).
 4. GA4 → BigQuery 일일 내보내기(무료 100만 이벤트/일 한도)와 `ga4-bigquery-analytics` 스킬로 `app_info.id`별 코호트·퍼널을 분석한다.

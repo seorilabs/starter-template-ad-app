@@ -5,18 +5,5 @@
   "home.rewardedAction": "Bekijk een korte advertentie om export te ontgrendelen",
   "home.completedCount": "Voltooide taken: {{count}}",
   "home.bonusUnlocked": "Bonus-export ontgrendeld voor deze sessie",
-  "home.offlineBadge": "100% offline — geen account nodig",
-  "home.settingsButton": "Instellingen",
-  "settings.title": "Instellingen",
-  "settings.close": "Sluiten",
-  "settings.privacyOptions": "Privacy-opties voor advertenties",
-  "settings.exportBackup": "Lokale back-up exporteren (JSON)",
-  "settings.deleteAll": "Alle lokale gegevens verwijderen",
-  "settings.deleteConfirmTitle": "Alle lokale gegevens verwijderen?",
-  "settings.deleteConfirmBody": "Alle op dit apparaat opgeslagen gegevens worden permanent gewist.",
-  "settings.cancel": "Annuleren",
-  "settings.deleteConfirmAction": "Verwijderen",
-  "settings.deletedNotice": "Alle lokale gegevens zijn verwijderd.",
-  "settings.privacyPolicy": "Privacybeleid",
-  "settings.support": "Ondersteuning: cs@seorilabs.com"
+  "home.settingsButton": "Instellingen"
 }

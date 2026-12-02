@@ -1,10 +1,8 @@
-import * as Localization from "expo-localization";
 import {
-  formatMessage,
-  resolveSupportedLocale,
-  type SupportedLocale,
-  type TranslationCatalog,
-} from "@seorilabs/product-core";
+  createAppTranslator,
+  detectDeviceLocale,
+} from "@seorilabs/app-mobile-kit";
+import type { SupportedLocale, TranslationCatalog } from "@seorilabs/product-core";
 
 import en from "./locales/en.json";
 import ko from "./locales/ko.json";
@@ -22,7 +20,7 @@ import vi from "./locales/vi.json";
 import zhHans from "./locales/zh-Hans.json";
 import zhHant from "./locales/zh-Hant.json";
 
-export const TRANSLATIONS: TranslationCatalog = {
+export const APP_TRANSLATIONS: TranslationCatalog = {
   en,
   ko,
   ja,
@@ -40,12 +38,8 @@ export const TRANSLATIONS: TranslationCatalog = {
   "zh-Hant": zhHant,
 };
 
-export function detectDeviceLocale(): SupportedLocale {
-  const firstTag = Localization.getLocales()[0]?.languageTag;
-  return resolveSupportedLocale(firstTag);
+export function createTranslator(locale: SupportedLocale = detectDeviceLocale()) {
+  return createAppTranslator(APP_TRANSLATIONS, locale);
 }
 
-export function createTranslator(locale: SupportedLocale) {
-  return (key: string, params?: Record<string, string | number>): string =>
-    formatMessage(TRANSLATIONS, locale, key, params);
-}
+export { detectDeviceLocale };

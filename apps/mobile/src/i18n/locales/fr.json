@@ -5,18 +5,5 @@
   "home.rewardedAction": "Regarder une courte pub pour débloquer l'export",
   "home.completedCount": "Tâches terminées : {{count}}",
   "home.bonusUnlocked": "Export bonus débloqué pour cette session",
-  "home.offlineBadge": "100 % hors ligne — aucun compte requis",
-  "home.settingsButton": "Paramètres",
-  "settings.title": "Paramètres",
-  "settings.close": "Fermer",
-  "settings.privacyOptions": "Préférences de confidentialité des annonces",
-  "settings.exportBackup": "Exporter la sauvegarde locale (JSON)",
-  "settings.deleteAll": "Supprimer toutes les données locales",
-  "settings.deleteConfirmTitle": "Supprimer toutes les données locales ?",
-  "settings.deleteConfirmBody": "Tous les enregistrements stockés sur cet appareil seront effacés définitivement.",
-  "settings.cancel": "Annuler",
-  "settings.deleteConfirmAction": "Supprimer",
-  "settings.deletedNotice": "Toutes les données locales ont été supprimées.",
-  "settings.privacyPolicy": "Politique de confidentialité",
-  "settings.support": "Assistance : cs@seorilabs.com"
+  "home.settingsButton": "Paramètres"
 }

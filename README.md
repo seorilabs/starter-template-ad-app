@@ -17,18 +17,14 @@
 
 ```text
 apps/mobile/                 # Expo SDK 58 (CNG Prebuild) React Native 앱
-  app.config.ts              # 환경변수 기반 앱 ID·AdMob ID 바인딩(기본 테스트 ID)
-  plugins/                   # Seorilabs Gradle 서명·태그 버전 주입 Config Plugin
-  src/ads/                   # AdMob + UMP(GDPR/CCPA) 동의 + 빈도캡/쿨다운 어댑터
-  src/analytics/             # Zero-Firebase 기본 NoopAnalyticsAdapter
-  src/storage/               # expo-sqlite 로컬 저장 + JSON 백업/전체 삭제
-  src/i18n/                  # 영어(en) 기본 + 15개 언어 카탈로그
-  src/review/                # expo-store-review 어댑터
-packages/product-core/       # SDK 독립 순수 도메인·광고 빈도 정책·리뷰 정책·단위 테스트
+  app.config.ts              # @seorilabs/expo-release-plugin(createSeoriExpoPlugins) 사용
+  src/App.tsx                # 제품 고유 UI (@seorilabs/app-mobile-kit useAppBootstrap 연결)
+  src/i18n/                  # 앱 전용 15개 언어 키 (공통 설정·개인정보 키는 app-mobile-kit 상속)
+packages/product-core/       # 제품 고유 순수 도메인 로직 (@seorilabs/app-core 재사용)
 play-store/                  # Google Play 설정 및 다국어 ASO 문구
 app-store/                   # 90일 검증 통과 후 iOS 확장용 설정 자리
 scripts/                     # 정적·아키텍처·다국어·public 위생·Expo prebuild·앱 초기화 스크립트
-.github/workflows/           # seorilabs/.github 재사용 워크플로우 얇은 caller
+.github/                     # seorilabs/.github 재사용 워크플로우 caller + renovate.json
 ```
 
 ## 새 앱 시작 절차

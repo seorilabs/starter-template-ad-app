@@ -5,18 +5,5 @@
   "home.rewardedAction": "Tonton iklan singkat untuk membuka ekspor",
   "home.completedCount": "Tugas selesai: {{count}}",
   "home.bonusUnlocked": "Ekspor bonus terbuka untuk sesi ini",
-  "home.offlineBadge": "100% offline — tanpa akun",
-  "home.settingsButton": "Pengaturan",
-  "settings.title": "Pengaturan",
-  "settings.close": "Tutup",
-  "settings.privacyOptions": "Pilihan privasi iklan",
-  "settings.exportBackup": "Ekspor cadangan lokal (JSON)",
-  "settings.deleteAll": "Hapus semua data lokal",
-  "settings.deleteConfirmTitle": "Hapus semua data lokal?",
-  "settings.deleteConfirmBody": "Semua catatan yang tersimpan di perangkat ini akan dihapus permanen.",
-  "settings.cancel": "Batal",
-  "settings.deleteConfirmAction": "Hapus",
-  "settings.deletedNotice": "Semua data lokal telah dihapus.",
-  "settings.privacyPolicy": "Kebijakan Privasi",
-  "settings.support": "Dukungan: cs@seorilabs.com"
+  "home.settingsButton": "Pengaturan"
 }

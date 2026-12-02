@@ -1,18 +1,10 @@
 import type { ExpoConfig } from "expo/config";
-
-// Public-repo safe defaults: official Google Mobile Ads test App IDs.
-// Production App IDs are injected via GitHub Actions repository variables or local .env at release build time.
-const TEST_ADMOB_ANDROID_APP_ID = "ca-app-pub-3940256099942544~3347511713";
-const TEST_ADMOB_IOS_APP_ID = "ca-app-pub-3940256099942544~1458002511";
+import { createSeoriExpoPlugins } from "@seorilabs/expo-release-plugin";
 
 const APP_NAME = process.env.EXPO_PUBLIC_APP_NAME || "AdApp Starter";
 const APP_SLUG = process.env.EXPO_PUBLIC_APP_SLUG || "ad-app-starter";
 const ANDROID_PACKAGE = process.env.EXPO_PUBLIC_ANDROID_PACKAGE || "com.seorilabs.adappstarter";
 const IOS_BUNDLE_ID = process.env.EXPO_PUBLIC_IOS_BUNDLE_ID || "com.seorilabs.adappstarter";
-
-const ADMOB_ANDROID_APP_ID =
-  process.env.EXPO_PUBLIC_ADMOB_ANDROID_APP_ID || TEST_ADMOB_ANDROID_APP_ID;
-const ADMOB_IOS_APP_ID = process.env.EXPO_PUBLIC_ADMOB_IOS_APP_ID || TEST_ADMOB_IOS_APP_ID;
 
 const config: ExpoConfig = {
   name: APP_NAME,
@@ -42,43 +34,12 @@ const config: ExpoConfig = {
         "This identifier will be used to deliver more relevant ads and keep the app free.",
     },
   },
-  plugins: [
-    [
-      "expo-build-properties",
-      {
-        android: {
-          compileSdkVersion: 36,
-          targetSdkVersion: 36,
-          minSdkVersion: 24,
-        },
-        ios: {
-          deploymentTarget: "16.4",
-        },
-      },
-    ],
-    "expo-localization",
-    "expo-sqlite",
-    [
-      "expo-splash-screen",
-      {
-        backgroundColor: "#0F172A",
-        image: "./assets/splash-icon.png",
-        imageWidth: 160,
-        resizeMode: "contain",
-      },
-    ],
-    [
-      "react-native-google-mobile-ads",
-      {
-        androidAppId: ADMOB_ANDROID_APP_ID,
-        iosAppId: ADMOB_IOS_APP_ID,
-        delayAppMeasurementInit: true,
-        userTrackingUsageDescription:
-          "This identifier will be used to deliver more relevant ads and keep the app free.",
-      },
-    ],
-    "./plugins/with-seori-android-release",
-  ],
+  plugins: createSeoriExpoPlugins({
+    splashBackgroundColor: "#0F172A",
+    splashImage: "./assets/splash-icon.png",
+    adMobAndroidAppId: process.env.EXPO_PUBLIC_ADMOB_ANDROID_APP_ID,
+    adMobIosAppId: process.env.EXPO_PUBLIC_ADMOB_IOS_APP_ID,
+  }),
   extra: {
     appSlug: APP_SLUG,
     privacyPolicyUrl:

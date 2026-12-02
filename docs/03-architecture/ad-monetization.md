@@ -15,5 +15,5 @@
 
 ## 무효 트래픽(IVT) 방지
 
-- `__DEV__` 빌드 또는 환경변수 미설정 시 `ad-config.ts`가 자동으로 Google 공식 테스트 광고 ID만 반환한다.
+- `__DEV__` 빌드 또는 환경변수 미설정 시 `@seorilabs/app-mobile-kit`의 `resolveAdUnitIds()`와 `@seorilabs/expo-release-plugin`의 `createSeoriExpoPlugins()`가 자동으로 Google 공식 테스트 광고 ID만 반환한다.
 - 실운영 광고 ID는 레포에 커밋하지 않고 GitHub Repository Variables를 통해 릴리즈 빌드 시점에만 주입한다.
