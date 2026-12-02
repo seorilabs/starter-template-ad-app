@@ -1,0 +1,22 @@
+{
+  "app.title": "AdApp 模板",
+  "app.tagline": "离线优先的日常工具",
+  "home.primaryAction": "完成示例任务",
+  "home.rewardedAction": "观看简短广告解锁导出功能",
+  "home.completedCount": "已完成任务：{{count}}",
+  "home.bonusUnlocked": "本次会话已解锁额外导出功能",
+  "home.offlineBadge": "100% 离线运行 — 无需账号",
+  "home.settingsButton": "设置",
+  "settings.title": "设置",
+  "settings.close": "关闭",
+  "settings.privacyOptions": "广告隐私选项",
+  "settings.exportBackup": "导出本地备份 (JSON)",
+  "settings.deleteAll": "删除所有本地数据",
+  "settings.deleteConfirmTitle": "确定删除所有本地数据吗？",
+  "settings.deleteConfirmBody": "此设备上保存的所有记录将被永久清除。",
+  "settings.cancel": "取消",
+  "settings.deleteConfirmAction": "删除",
+  "settings.deletedNotice": "所有本地数据已清除。",
+  "settings.privacyPolicy": "隐私政策",
+  "settings.support": "支持：cs@seorilabs.com"
+}

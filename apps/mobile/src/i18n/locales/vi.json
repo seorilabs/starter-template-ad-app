@@ -1,0 +1,22 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Công cụ hằng ngày ngoại tuyến",
+  "home.primaryAction": "Hoàn thành tác vụ mẫu",
+  "home.rewardedAction": "Xem quảng cáo ngắn để mở khóa xuất dữ liệu",
+  "home.completedCount": "Tác vụ đã hoàn thành: {{count}}",
+  "home.bonusUnlocked": "Đã mở khóa xuất dữ liệu cho phiên này",
+  "home.offlineBadge": "100% ngoại tuyến — không cần tài khoản",
+  "home.settingsButton": "Cài đặt",
+  "settings.title": "Cài đặt",
+  "settings.close": "Đóng",
+  "settings.privacyOptions": "Tùy chọn quyền riêng tư quảng cáo",
+  "settings.exportBackup": "Xuất bản sao lưu cục bộ (JSON)",
+  "settings.deleteAll": "Xóa toàn bộ dữ liệu cục bộ",
+  "settings.deleteConfirmTitle": "Xóa toàn bộ dữ liệu cục bộ?",
+  "settings.deleteConfirmBody": "Mọi bản ghi lưu trên thiết bị này sẽ bị xóa vĩnh viễn.",
+  "settings.cancel": "Hủy",
+  "settings.deleteConfirmAction": "Xóa",
+  "settings.deletedNotice": "Đã xóa toàn bộ dữ liệu cục bộ.",
+  "settings.privacyPolicy": "Chính sách quyền riêng tư",
+  "settings.support": "Hỗ trợ: cs@seorilabs.com"
+}

@@ -1,0 +1,22 @@
+{
+  "app.title": "AdApp 範本",
+  "app.tagline": "離線優先的日常工具",
+  "home.primaryAction": "完成範例任務",
+  "home.rewardedAction": "觀看簡短廣告解鎖匯出功能",
+  "home.completedCount": "已完成任務：{{count}}",
+  "home.bonusUnlocked": "本次工作階段已解鎖額外匯出功能",
+  "home.offlineBadge": "100% 離線運作 — 無須帳號",
+  "home.settingsButton": "設定",
+  "settings.title": "設定",
+  "settings.close": "關閉",
+  "settings.privacyOptions": "廣告隱私選項",
+  "settings.exportBackup": "匯出本機備份 (JSON)",
+  "settings.deleteAll": "刪除所有本機資料",
+  "settings.deleteConfirmTitle": "確定刪除所有本機資料嗎？",
+  "settings.deleteConfirmBody": "此裝置上儲存的所有記錄將被永久清除。",
+  "settings.cancel": "取消",
+  "settings.deleteConfirmAction": "刪除",
+  "settings.deletedNotice": "所有本機資料已清除。",
+  "settings.privacyPolicy": "隱私權政策",
+  "settings.support": "支援：cs@seorilabs.com"
+}

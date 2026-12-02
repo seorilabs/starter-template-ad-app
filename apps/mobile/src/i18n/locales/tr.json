@@ -1,0 +1,22 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Çevrimdışı günlük araç",
+  "home.primaryAction": "Örnek görevi tamamla",
+  "home.rewardedAction": "Dışa aktarmayı açmak için kısa bir reklam izle",
+  "home.completedCount": "Tamamlanan görevler: {{count}}",
+  "home.bonusUnlocked": "Bu oturum için bonus dışa aktarma açıldı",
+  "home.offlineBadge": "%100 çevrimdışı — hesap gerekmez",
+  "home.settingsButton": "Ayarlar",
+  "settings.title": "Ayarlar",
+  "settings.close": "Kapat",
+  "settings.privacyOptions": "Reklam gizlilik seçenekleri",
+  "settings.exportBackup": "Yerel yedeği dışa aktar (JSON)",
+  "settings.deleteAll": "Tüm yerel verileri sil",
+  "settings.deleteConfirmTitle": "Tüm yerel veriler silinsin mi?",
+  "settings.deleteConfirmBody": "Bu cihazda kayıtlı tüm veriler kalıcı olarak silinecek.",
+  "settings.cancel": "İptal",
+  "settings.deleteConfirmAction": "Sil",
+  "settings.deletedNotice": "Tüm yerel veriler silindi.",
+  "settings.privacyPolicy": "Gizlilik Politikası",
+  "settings.support": "Destek: cs@seorilabs.com"
+}
