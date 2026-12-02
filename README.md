@@ -10,6 +10,7 @@
   - 일반 무료·광고 포트폴리오 앱(기본값): `Seolee Apps` (`wellknowngeek@gmail.com`, ID `5547060480954653351`)
   - 조직 계정 필수 카테고리(건강·돌봄 등) 또는 `Seori Labs` 공식 브랜드 주력 무료 앱: `Seori Labs` 조직 (`ih@seorilabs.com`, ID `5851687664284043768`)
   - Play Billing(인앱결제·구독·유료 배포)이 필요한 앱: `SeoriLabs` 주력 한국 개인 (`magicsih@gmail.com`, ID `7593567020638200144`)
+- **공용 라이브러리 자동 반영 (`seorilabs/app-foundation` + Renovate)**: 스플래시 수명주기, 광고(AdMob·UMP·빈도캡), 지표 팩토리, SQLite 백업, 연례 Android `targetSdk` 플러그인은 공개 npm 패키지(`@seorilabs/app-core`, `@seorilabs/app-mobile-kit`, `@seorilabs/expo-release-plugin`)로 중앙 관리합니다. `.github/renovate.json`이 patch·minor 업데이트 PR을 자동 생성하고 무료 `ubuntu-latest` `Static Checks` 통과 시 `main`에 자동 머지하므로, 다음 릴리즈 빌드 때 전 앱에 일괄 반영됩니다.
 - **스팸·복제 금지**: 공용 인프라(AdMob/UMP, SQLite 백업, 15개 언어 파이프라인, CI)만 공유하고, 앱별 도메인 로직·정보 구조(IA)·UI·아이콘·스토어 문구는 반드시 독립적으로 설계합니다.
 
 ## 디렉터리 구조
