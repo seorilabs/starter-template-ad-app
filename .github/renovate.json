@@ -4,6 +4,7 @@
   "timezone": "Asia/Seoul",
   "labels": ["dependencies"],
   "rangeStrategy": "bump",
+  "platformAutomerge": false,
   "packageRules": [
     {
       "description": "Group and auto-merge @seorilabs foundation patch/minor updates after Static Checks pass",
@@ -13,7 +14,6 @@
       "automerge": true,
       "automergeType": "pr",
       "automergeStrategy": "squash",
-      "platformAutomerge": true,
       "schedule": ["at any time"]
     },
     {
